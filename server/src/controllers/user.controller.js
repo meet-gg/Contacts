@@ -3,7 +3,6 @@ import { asyncHandler } from '../config/asyncHandler.js';
 import { ApiError } from '../config/ApiError.js';
 import { ApiResponse } from '../config/ApiResponse.js';
 import { Contact } from '../models/contact.models.js';
-import mongoose from 'mongoose';
 
 const registerUser = asyncHandler(async (req, res) => {
     const {name, email, password,confirmPassword} = req.body;
